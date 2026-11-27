@@ -2,6 +2,10 @@
 
 MICROVERSE LAB itself is a self-contained original application. It includes one third-party font asset.
 
+## Procedural runtime assets
+
+All particle materials, celestial surfaces, cloud layers, star granulation, rings, nebulae, field visualisations and audio are generated procedurally at runtime from original code. No external images, textures, music, sound effects, sample libraries, 3D models or shader files are bundled or fetched.
+
 ## Vazirmatn
 
 - **Typeface:** Vazirmatn
